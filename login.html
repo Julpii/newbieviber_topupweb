@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - K8Store</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" href="images/K8icon.png">
+</head>
+
+<body>
+    <header class="l-header">
+        <a class="title" href="home.html">K8Store</a>
+        <input type="search" name="" id="" class="input-search" placeholder="Search here...">
+        <button type="submit" class="input-submit">SEARCH</button>
+        <nav>
+            <ul>
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="#ABOUT">ABOUT</a></li>          
+                <li><a href="#CONTACT">CONTACT</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="login-section">
+            <h1 class="title-p">Login</h1>
+            <form class="login-form" action="login-process.php" method="post">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit" class="login-submit">LOGIN</button>
+            </form>
+            <p class="signup-link">Don't have an account? <a href="signup.html">Sign Up</a></p>
+        </section>
+    </main>
+</body>
+
+</html>

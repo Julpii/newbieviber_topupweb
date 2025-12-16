@@ -1,0 +1,516 @@
+/* General Styles */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Top-Up Options Styles */
+.top-up-options {
+  text-align: center;
+  
+}
+
+.top-up-options ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Radio Button Grid Styles */
+.radio_grid {
+  display: flex;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px; /* Adjust gap for spacing between buttons */
+  justify-content: center;
+ 
+}
+
+.radio_grid li {
+  display: flex;
+  flex-direction: column; /* Stack content vertically */
+  align-items: center;
+  justify-content: center; /* Center content within buttons */
+}
+
+.radio_grid li label{
+  display: flex;
+  flex-direction: column; /* Stack content vertically */
+  align-items: center;
+  justify-content: center; /* Center content within buttons */
+  font-weight:bolder;
+  cursor: pointer;
+  width: 150px; /* Adjust width for desired button size */
+  height: 70px; /* Adjust height for desired button size */
+  padding: 8px 15px;
+  border: 2px solid #ffcc00; /* Adjust border color */
+  background-color: #ffcc00; /* Adjust background color */
+  border-radius: 5px; /* Rounded corners */
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+
+/* Hide the default radio button */
+input[type="radio"] {
+  display: none;
+}
+
+/* Style the selected label (button) */
+input[type="radio"]:checked + label {
+  background-color: #d36200; /* Adjust background color on selection */
+  border: 2px solid #d36200; /* Adjust border color on selection */
+}
+
+
+/* Header Styles */
+.l-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #000;
+  border-bottom: 2px solid #444;
+}
+
+.l-header a {
+  font-weight: bold;
+}
+
+.title {
+  font-size: 2em;
+  color: #ffcc00;
+}
+
+.input-search {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.input-submit {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffcc00;
+  color: #000;
+  cursor: pointer;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+/* Main Content Styles */
+main {
+  padding: 2rem;
+}
+
+.title-p {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.head {
+  display:flex;
+  flex-wrap: nowrap;
+  justify-content: center; 
+}
+
+img {
+  
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+/* Footer Styles */
+footer {
+  background-color: #000;
+  padding: 20px;
+  text-align: center;
+}
+
+footer .sosmed a img {
+  width: 40px;
+  height: 40px;
+  margin: 0 10px;
+  transition: transform 0.3s;
+}
+
+footer .sosmed a img:hover {
+  transform: scale(1.1);
+}
+
+#copyright {
+  text-align: center;
+  padding: 10px;
+  background-color: #000;
+  border-top: 2px solid #444;
+}
+
+form{
+  display: grid;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+  height: 1em;
+  margin-top: 5px;
+}
+
+.container{
+  width: 1024px;
+    margin: 20vh auto 0 auto;
+    padding: 20px;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.uidform 
+{
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.method_buttons{
+  display: flex;
+  background-color: #484848;
+  border: #484848;
+  border-radius: 10px;
+  border: none;
+ 
+  padding-bottom: 5%;
+    
+}
+
+.methods {
+  display: flex;
+  justify-content: center;  
+  background-color: #5b5b5b;
+  border: none;
+  border-radius: 5px;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+  margin: 30px;
+  
+}
+
+#qris {
+  display: flex;
+  width: 500px;
+  height: 70px;
+  background-color: #ffcc00;
+  border: 10px solid #ffcc00;
+  border-radius: 5px;
+  margin: 30px;
+}
+
+#e-wallet {
+  display: flex;
+  width: 500px;
+  height: 70px;
+  background-color: #ffcc00;
+  border: 10px solid #ffcc00;
+  border-radius: 5px;
+  margin: 30px;
+}
+
+#bank {
+  display: flex;
+  width: 500px;
+  height: 70px;
+  background-color: #ffcc00;
+  border: 10px solid #ffcc00;
+  border-radius: 5px;
+  margin: 30px;
+}
+
+/* Payment Methods Section */
+.topup_methods {
+  margin: 20px;
+  text-align: center;
+}
+
+.method_buttons {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.methods {
+  display: flex;
+  gap: 20px;
+}
+
+.methods li {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Payment Buttons */
+.methods input[type="button"] {
+  width: 150px;
+  height: 70px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+/* Toggleable Options */
+.toggleable {
+  display: none;
+  background-color: #ffcc00;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.toggleable button {
+  display: block;
+  width: 100%;
+  padding: 8px 15px;
+  margin-top: 5px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.toggleable button:hover {
+  background-color: #d36200;
+}
+
+/* Show toggleable options when the button is active */
+.methods input[type="button"]:checked + .toggleable {
+  display: block;
+}
+
+/* Hide the default radio button */
+input[type="button"] {
+  display: none;
+}
+
+/* Styling for checked button */
+.methods input[type="button"]:checked {
+  background-color: #d36200;
+  border: 2px solid #d36200;
+}
+
+/*payment method section*/
+
+.payment-container{
+  display: flex;
+  flex-direction: column;
+  border: none;
+  gap: 20px;
+
+  width: 800px;
+    margin: auto auto 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+/*payment method button*/
+
+
+.bank-transfer-button, .e-wallet-button{
+  color: #000;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  background-color: #aaa;
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+
+}
+
+.bank-transfer-button, .e-wallet-button p{
+  text-align: center;
+  color: #fff;
+}
+
+#e-wallet-options, #bank-options {
+  width: 100%;
+  color: #000;
+  height: 70px;
+  background-color: #f0f0f0;
+  text-align: center;
+  border: none;
+  border-radius: 7px;
+
+}
+
+#e-wallet-options > *, #bank-options > *  {
+  margin: .5em 0;
+}
+
+
+
+.hidden-ewallet, .hidden-bank {
+  display: none;
+}
+
+.order_button{
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 7px;
+
+}
+
+/* Modal Container */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto; /* 15% from the top and centered */
+  padding: 20px;
+  border: 1px solid #888;
+  width: 40%; /* Could be more or less, depending on screen size */
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2), 0px 6px 20px 0px rgba(0, 0, 0, 0.19); /* Shadow */
+  border-radius: 10px;
+}
+
+/* Close Button */
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Modal Header */
+.modal-content p:first-of-type {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Modal Paragraphs */
+.modal-content p {
+  margin: 10px 0;
+}
+
+/* Continue Button */
+.continue-payment-button {
+  background-color: #ff6600; /* Orange */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.continue-payment-button:hover {
+  background-color: #e65c00; /* Darker Orange */
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+}
+
+#form {
+  width: 800px;
+  margin: auto auto 0 auto;
+  padding: 20px;
+  background-color: whitesmoke;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.section-container {
+  width: 800px;
+  margin: auto auto 0 auto;
+  padding: 20px;
+  background-color: whitesmoke;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+#form h1 {
+  color: #0f2027;
+  text-align: center;
+}
+.black {
+  color: #0f2027;
+  text-align: center;
+}
+
+.input-control.error input {
+  border-color: #ff3860;
+}
+
+@media screen and (max-width: 800px){
+  
+  #form{
+    width: auto;
+  }
+
+  .section-container{
+    width: auto;
+  }
+
+  .payment-container{
+    width: auto;
+  }
+}

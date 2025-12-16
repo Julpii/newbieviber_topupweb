@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Fire | Top-Up Store</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="icon" href="images/K8icon.png">
+</head>
+
+<body>
+  <header class="l-header">
+    <a class="title" href="home.html">K8Store</a>
+    <input type="search" name="" id="" class="input-search" placeholder="Search here...">
+    <button type="submit" class="input-submit">SEARCH</button>
+    <nav>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="#ABOUT">ABOUT</a></li>
+        <li><a href="#CONTACT">CONTACT</a></li>
+        <li><a href="login.html">LOGIN</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+  <main>
+    <section class="head">
+      <h1 class="title-p">Free Fire Top-Up</h1>
+    </section>
+
+    <section class="uidform">
+      <div class="">
+        <form id="form" action="/">
+          <label for="usernameText" class="black">Enter Your Username ID:</label>
+          <input id="usernameText" name="username" class="input-search" type="text" placeholder="Username ID" required>
+          <span class="error" id="userIdError"></span>
+        </form>
+      </div>
+    </section>
+
+    <section class="top-up-options">
+      <h3>Choose Nominal:</h3>
+      <div class="section-container">
+        <ul class="radio_grid">
+          <li>
+            <input type="radio" id="top-up-210" name="top-up-amount" value="210 Diamonds - Rp.30.000">
+            <label for="top-up-210">210 Diamonds <br> Rp.30.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-420" name="top-up-amount" value="420 Diamonds - Rp.56.000">
+            <label for="top-up-420">420 Diamonds <br> Rp.56.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-635" name="top-up-amount" value="635 Diamonds - Rp.80.000">
+            <label for="top-up-635">635 Diamonds <br> Rp.80.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-800" name="top-up-amount" value="800 Diamonds - Rp.105.000">
+            <label for="top-up-800">800 Diamonds <br> Rp.105.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-1076" name="top-up-amount" value="1076 Diamonds - Rp.135.000">
+            <label for="top-up-1076">1076 Diamonds <br> Rp.135.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-2230" name="top-up-amount" value="2230 Diamonds - Rp.287.000">
+            <label for="top-up-2230">2230 Diamonds <br> Rp.287.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-3640" name="top-up-amount" value="3640 Diamonds - Rp.467.000">
+            <label for="top-up-3640">3640 Diamonds <br> Rp.467.000</label>
+          </li>
+          <li>
+            <input type="radio" id="top-up-7290" name="top-up-amount" value="7290 Diamonds - Rp.612.000">
+            <label for="top-up-7290">7290 Diamonds <br> Rp.612.000</label>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="topup_methods">
+      <h3>Select Payment Method:</h3>
+      <div class="payment-container">
+
+        <button id="toggle-e-wallet" class="e-wallet-button">
+          <p>E-Wallet</p>
+        </button>
+        <div id="e-wallet-options" class="hidden-ewallet">
+          <div>
+            <input type="radio" name="payment-type" id="gopay" value="Gopay">
+            <label for="gopay">GoPay</label>
+          </div>
+          <div>
+            <input type="radio" name="payment-type" id="dana" value="Dana">
+            <label for="dana">Dana</label>
+          </div>
+          <div>
+            <input type="radio" name="payment-type" id="ovo" value="Ovo">
+            <label for="ovo">Ovo</label>
+          </div>
+        </div>
+
+
+        <button id="toggle-bank" class="bank-transfer-button">
+          <p>Bank Transfer</p>
+        </button>
+        <div id="bank-options" class="hidden-bank">
+          <div class="payment_container">
+            <div >
+              <input type="radio" name="payment-type" id="BNI" value="BNI">
+              <label for="BNI">BNI</label>
+            </div>
+            <div >
+              <input type="radio" name="payment-type" id="BCA" value="BCA">
+              <label for="BCA">BCA</label>
+            </div>
+            <div>
+              <input type="radio" name="payment-type" id="PAYPAL" value="PAYPAL">
+              <label for="PAYPAL">PAYPAL</label>
+            </div>
+          </div>
+        </div>
+
+        <button id="order_button" class="order_button" onclick="validateAndSubmit();">
+        Order now
+      </button>
+    </section>
+
+
+    <div id="orderModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="window.location.href = 'freefire.html'">&times;</span>
+        <p style="color: black;">Order Confirmation</p>
+        <p style="color: black;">Product: <span id="product"></span></p>
+        <p style="color: black;">UID: <span id="userID"></span></p>
+        <p style="color: black;">Payment Method: <span id="paymentMethod"></span></p>
+        <button id="continuePayment" class="continue-payment-button" onclick="window.location.href = 'invoice.html'"
+          ;>Continue Transaction</button>
+      </div>
+    </div>
+
+
+  </main>
+
+  <footer>
+    <div class="sosmed">
+      <h1>SOSIAL MEDIA</h1>
+      <a href="https://instagram.com/wrzeno_" target="_blank" rel="noopener noreferrer"><img src="./images/ig.png"
+          alt=""></a>
+      <a href="http://" target="_blank" rel="noopener noreferrer"><img src="./images//fb.png" alt=""></a>
+      <a href="http://" target="_blank" rel="noopener noreferrer"><img src="./images/github.png" alt=""></a>
+      <a href="http://" target="_blank" rel="noopener noreferrer"><img src="./images/linkedin.png" alt=""></a>
+    </div>
+  </footer>
+  <div id="copyright">
+    &copy;2024 K8Store
+  </div>
+
+
+  <link rel="stylesheet" href="freefire.css">
+  <link rel="stylesheet" href="input.css">
+  <script src="freefire.js"></script>
+  <script src="validation.js"></script>
+  <script src="validationUser.js"></script>
+</body>
+
+</html>
